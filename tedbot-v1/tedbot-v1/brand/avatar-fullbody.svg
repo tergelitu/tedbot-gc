@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1100" viewBox="0 0 800 1100">
+<defs>
+<radialGradient id="bg" cx="50%" cy="38%" r="70%"><stop offset="0%" stop-color="#16263D"/><stop offset="100%" stop-color="#08101B"/></radialGradient>
+<radialGradient id="shell" gradientUnits="userSpaceOnUse" cx="320" cy="300" r="760"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="#E4E8EE"/><stop offset="100%" stop-color="#9DA7B5"/></radialGradient>
+<radialGradient id="limb" gradientUnits="userSpaceOnUse" cx="330" cy="520" r="620"><stop offset="0%" stop-color="#FBFCFD"/><stop offset="55%" stop-color="#D9DEE5"/><stop offset="100%" stop-color="#97A1AF"/></radialGradient>
+<radialGradient id="joint" cx="38%" cy="32%" r="75%"><stop offset="0%" stop-color="#3A414C"/><stop offset="100%" stop-color="#121519"/></radialGradient>
+<radialGradient id="curl" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#4A505A"/><stop offset="60%" stop-color="#22262D"/><stop offset="100%" stop-color="#121418"/></radialGradient>
+<linearGradient id="visor" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#151C27"/><stop offset="100%" stop-color="#04070B"/></linearGradient>
+<filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="spec" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="800" height="1100" rx="40" fill="url(#bg)"/>
+<circle cx="400" cy="470" r="330" fill="none" stroke="#18283F" stroke-width="2"/>
+<circle cx="400" cy="470" r="250" fill="none" stroke="#152338" stroke-width="2"/>
+<ellipse cx="400" cy="1030" rx="190" ry="24" fill="#000" opacity="0.55" filter="url(#soft)"/>
+<!-- legs -->
+<path d="M352 720 L344 850" stroke="url(#limb)" stroke-width="72" stroke-linecap="round"/>
+<path d="M448 720 L456 850" stroke="url(#limb)" stroke-width="72" stroke-linecap="round"/>
+<circle cx="344" cy="862" r="30" fill="url(#joint)"/>
+<circle cx="456" cy="862" r="30" fill="url(#joint)"/>
+<path d="M342 880 L338 975" stroke="url(#limb)" stroke-width="64" stroke-linecap="round"/>
+<path d="M458 880 L462 975" stroke="url(#limb)" stroke-width="64" stroke-linecap="round"/>
+<rect x="282" y="968" width="112" height="58" rx="28" fill="url(#shell)"/>
+<rect x="406" y="968" width="112" height="58" rx="28" fill="url(#shell)"/>
+<rect x="282" y="1008" width="112" height="16" rx="8" fill="#1A1E25"/>
+<rect x="406" y="1008" width="112" height="16" rx="8" fill="#1A1E25"/>
+<!-- hips -->
+<rect x="312" y="650" width="176" height="92" rx="42" fill="url(#joint)"/>
+<!-- left arm (down) -->
+<circle cx="286" cy="478" r="38" fill="url(#joint)"/>
+<path d="M278 492 L258 600" stroke="url(#limb)" stroke-width="58" stroke-linecap="round"/>
+<circle cx="256" cy="612" r="24" fill="url(#joint)"/>
+<path d="M258 626 L272 708" stroke="url(#limb)" stroke-width="54" stroke-linecap="round"/>
+<circle cx="276" cy="738" r="35" fill="url(#shell)"/>
+<!-- torso -->
+<rect x="286" y="436" width="228" height="240" rx="96" fill="url(#shell)"/>
+<path d="M312 520 C 318 470, 350 448, 392 444" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.7" filter="url(#spec)"/>
+<path d="M300 606 C 340 640, 460 640, 500 606" stroke="#AEB7C3" stroke-width="3" fill="none"/>
+<rect x="346" y="512" width="108" height="64" rx="22" fill="url(#visor)"/>
+<path d="M362 560 L382 546 L398 552 L418 532 L438 538" stroke="#34D399" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+<circle cx="438" cy="530" r="4" fill="#34D399" filter="url(#glow)"/>
+<!-- right arm (waving) -->
+<circle cx="514" cy="478" r="38" fill="url(#joint)"/>
+<path d="M526 470 L590 404" stroke="url(#limb)" stroke-width="58" stroke-linecap="round"/>
+<circle cx="598" cy="396" r="24" fill="url(#joint)"/>
+<path d="M602 380 L620 300" stroke="url(#limb)" stroke-width="54" stroke-linecap="round"/>
+<circle cx="624" cy="270" r="36" fill="url(#shell)"/>
+<path d="M606 248 Q616 232 632 236" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.8"/>
+<!-- neck + head -->
+<rect x="370" y="396" width="60" height="58" rx="14" fill="url(#joint)"/>
+<ellipse cx="400" cy="420" rx="120" ry="14" fill="#000" opacity="0.35" filter="url(#soft)"/>
+<circle cx="258" cy="288" r="28" fill="url(#joint)"/>
+<circle cx="542" cy="288" r="28" fill="url(#joint)"/>
+<rect x="264" y="160" width="272" height="252" rx="118" fill="url(#shell)"/>
+<ellipse cx="288" cy="300" rx="10" ry="40" fill="#FFFFFF" opacity="0.6" filter="url(#spec)"/>
+<circle cx="292" cy="212" r="28" fill="url(#curl)"/>
+<circle cx="320" cy="180" r="31" fill="url(#curl)"/>
+<circle cx="358" cy="160" r="33" fill="url(#curl)"/>
+<circle cx="400" cy="154" r="34" fill="url(#curl)"/>
+<circle cx="442" cy="160" r="33" fill="url(#curl)"/>
+<circle cx="480" cy="180" r="31" fill="url(#curl)"/>
+<circle cx="508" cy="212" r="28" fill="url(#curl)"/>
+<path d="M306 168 Q320 154 336 160 M344 146 Q358 134 374 140 M386 136 Q400 126 416 134 M428 140 Q442 132 456 142 M466 160 Q480 154 492 164" stroke="#6B7280" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="298" y="226" width="204" height="140" rx="62" fill="url(#visor)"/>
+<path d="M326 246 C 350 236, 380 232, 408 236" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.13"/>
+<rect x="342" y="264" width="28" height="42" rx="14" fill="#34D399" filter="url(#glow)"/>
+<rect x="430" y="264" width="28" height="42" rx="14" fill="#34D399" filter="url(#glow)"/>
+<path d="M372 330 Q400 348 428 330" stroke="#34D399" stroke-width="6" fill="none" stroke-linecap="round" filter="url(#glow)"/>
+</svg>

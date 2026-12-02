@@ -1,0 +1,43 @@
+# tedbot-v1 settings  (secrets go in config/.env, never here)
+
+bot:
+  name: tedbot-v1
+  symbol: XAUUSD            # exact name at your broker (XAUUSD, XAUUSDm, GOLD ...)
+  timezone_sessions: UTC-5  # sessions/killzones are fixed UTC-5
+  loop_seconds: 5
+  history_days: 15          # M1 history the engine reads each 5m close
+
+risk:
+  risk_per_trade_pct: 1.0   # % of balance lost if SL hits (1R)
+  max_sl_pips: 150          # skip trades needing a bigger stop
+  min_sl_pips: 20
+  max_spread_pips: 4        # skip if live spread is wider
+  daily_stop_r: -3          # stop trading for the day at -3R
+  weekly_stop_r: -6
+  allow_live: false         # must be true AND setup mode 'live' AND a real account to trade real money
+
+limits:
+  max_per_session: 2
+  max_per_day: 5
+  one_open_trade_per_setup: true
+
+sessions:                   # UTC-5 hours
+  asia: [18, 1]
+  london: [1, 7]
+  new-york: [7, 12]
+  killzones: [[2, 5], [7, 10]]
+
+news:
+  enabled: true
+  block_minutes: 30         # no entries +-30 min around high-impact USD news
+  feed: https://nfs.faireconomy.media/ff_calendar_thisweek.json
+
+telegram:
+  daily_report_utc: "22:05" # 06:05 Ulaanbaatar, after NY close
+  send_trade_alerts: true
+
+journal:
+  csv: data/trades_journal.csv   # TedJournal export -> "You" line in reports
+
+backtest:
+  cost_pips: 4

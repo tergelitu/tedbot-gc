@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="tedbot-v1 thinking, chin on hand, one eye lit and one dimmed">
+<defs>
+<radialGradient id="pb-glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#15304D"></stop><stop offset="100%" stop-color="#0A1220" stop-opacity="0"></stop></radialGradient>
+<radialGradient id="pb-shell" cx="36%" cy="26%" r="80%"><stop offset="0%" stop-color="#FFFFFF"></stop><stop offset="55%" stop-color="#E6E9EE"></stop><stop offset="100%" stop-color="#AEB7C3"></stop></radialGradient>
+<radialGradient id="pb-curl" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#4A505A"></stop><stop offset="60%" stop-color="#22262D"></stop><stop offset="100%" stop-color="#121418"></stop></radialGradient>
+<filter id="pb-glowf" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="9" result="b"></feGaussianBlur><feMerge><feMergeNode in="b"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+<filter id="pb-soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="22"></feGaussianBlur></filter>
+</defs>
+<rect width="1080" height="1350" fill="#0A1220"></rect>
+<circle cx="540" cy="560" r="470" fill="url(#pb-glow)"></circle>
+<rect x="40" y="40" width="1000" height="1270" rx="8" fill="none" stroke="#1B2B42" stroke-width="2"></rect>
+<circle cx="800" cy="300" r="12" fill="#10B981" opacity="0.55"></circle>
+<circle cx="846" cy="250" r="18" fill="#10B981" opacity="0.75"></circle>
+<circle cx="908" cy="186" r="26" fill="#10B981" filter="url(#pb-glowf)"></circle>
+<path d="M240 1350 C 250 1060, 380 950, 540 940 C 700 950, 830 1060, 840 1350 Z" fill="url(#pb-shell)"></path>
+<rect x="494" y="770" width="92" height="190" rx="24" fill="#1A1E25"></rect>
+<ellipse cx="540" cy="800" rx="230" ry="30" fill="#000000" opacity="0.4" filter="url(#pb-soft)"></ellipse>
+<g transform="rotate(-8 540 560)">
+<circle cx="322" cy="560" r="52" fill="#1A1E25"></circle>
+<circle cx="758" cy="560" r="52" fill="#1A1E25"></circle>
+<rect x="330" y="330" width="420" height="400" rx="190" fill="url(#pb-shell)"></rect>
+<circle cx="362" cy="416" r="48" fill="url(#pb-curl)"></circle>
+<circle cx="410" cy="366" r="54" fill="url(#pb-curl)"></circle>
+<circle cx="474" cy="336" r="56" fill="url(#pb-curl)"></circle>
+<circle cx="540" cy="326" r="58" fill="url(#pb-curl)"></circle>
+<circle cx="606" cy="336" r="56" fill="url(#pb-curl)"></circle>
+<circle cx="670" cy="366" r="54" fill="url(#pb-curl)"></circle>
+<circle cx="718" cy="416" r="48" fill="url(#pb-curl)"></circle>
+<path d="M384 338 Q404 318 430 326 M450 306 Q472 290 498 298 M520 292 Q542 280 566 290 M586 298 Q608 288 630 300 M650 318 Q670 310 690 324" stroke="#6B7280" stroke-width="6" fill="none" stroke-linecap="round"></path>
+<rect x="378" y="436" width="324" height="214" rx="96" fill="#0B0E13"></rect>
+<path d="M416 466 C 452 450, 500 446, 544 450" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.12"></path>
+<rect x="452" y="512" width="40" height="18" rx="9" fill="#26323A"></rect>
+<rect x="590" y="494" width="40" height="64" rx="20" fill="#34D399" filter="url(#pb-glowf)"></rect>
+<path d="M500 600 H580" stroke="#34D399" stroke-width="8" stroke-linecap="round" opacity="0.8" filter="url(#pb-glowf)"></path>
+</g>
+<path d="M330 1250 C 340 1060, 380 900, 430 790" stroke="url(#pb-shell)" stroke-width="84" fill="none" stroke-linecap="round"></path>
+<ellipse cx="438" cy="760" rx="66" ry="58" fill="url(#pb-shell)"></ellipse>
+<path d="M392 752 Q438 728 484 752" stroke="#B9C1CC" stroke-width="5" fill="none" stroke-linecap="round"></path>
+<text x="80" y="110" font-family="DejaVu Sans Mono" font-size="22" letter-spacing="2" fill="#10B981">XAUUSD · 02</text>
+<text x="1000" y="110" text-anchor="end" font-family="DejaVu Sans Mono" font-size="22" letter-spacing="2" fill="#64748B">2026</text>
+<text x="74" y="226" font-family="DejaVu Sans" font-weight="bold" font-size="118" letter-spacing="-4" fill="#F1F5F9">tedbot<tspan fill="#10B981">-v1</tspan></text>
+<text x="80" y="276" font-family="DejaVu Sans Mono" font-size="28" fill="#94A3B8">one eye on the market.</text>
+</svg>

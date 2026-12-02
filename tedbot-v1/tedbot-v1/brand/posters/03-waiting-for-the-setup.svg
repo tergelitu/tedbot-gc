@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="tedbot-v1 leaning back with hands behind its head, dark visor reflecting a single green candle">
+<defs>
+<radialGradient id="pc-glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#15304D"></stop><stop offset="100%" stop-color="#0A1220" stop-opacity="0"></stop></radialGradient>
+<radialGradient id="pc-shell" cx="36%" cy="26%" r="80%"><stop offset="0%" stop-color="#FFFFFF"></stop><stop offset="55%" stop-color="#E6E9EE"></stop><stop offset="100%" stop-color="#AEB7C3"></stop></radialGradient>
+<radialGradient id="pc-curl" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#4A505A"></stop><stop offset="60%" stop-color="#22262D"></stop><stop offset="100%" stop-color="#121418"></stop></radialGradient>
+<linearGradient id="pc-visor" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#121821"></stop><stop offset="100%" stop-color="#05070A"></stop></linearGradient>
+<filter id="pc-glowf" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="8" result="b"></feGaussianBlur><feMerge><feMergeNode in="b"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+<filter id="pc-soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="22"></feGaussianBlur></filter>
+</defs>
+<rect width="1080" height="1350" fill="#0A1220"></rect>
+<circle cx="540" cy="620" r="480" fill="url(#pc-glow)"></circle>
+<rect x="40" y="40" width="1000" height="1270" rx="8" fill="none" stroke="#1B2B42" stroke-width="2"></rect>
+<rect x="300" y="560" width="480" height="760" rx="120" fill="#121A26"></rect>
+<rect x="330" y="600" width="420" height="700" rx="100" fill="#0F1722"></rect>
+<path d="M260 1350 C 268 1090, 390 990, 540 980 C 690 990, 812 1090, 820 1350 Z" fill="url(#pc-shell)"></path>
+<path d="M336 1060 C 260 940, 210 800, 250 700 C 280 630, 340 590, 400 560" stroke="url(#pc-shell)" stroke-width="80" fill="none" stroke-linecap="round"></path>
+<path d="M744 1060 C 820 940, 870 800, 830 700 C 800 630, 740 590, 680 560" stroke="url(#pc-shell)" stroke-width="80" fill="none" stroke-linecap="round"></path>
+<rect x="496" y="800" width="88" height="200" rx="24" fill="#1A1E25"></rect>
+<ellipse cx="540" cy="830" rx="220" ry="30" fill="#000000" opacity="0.4" filter="url(#pc-soft)"></ellipse>
+<g transform="rotate(-10 540 600)">
+<circle cx="318" cy="610" r="52" fill="#1A1E25"></circle>
+<circle cx="762" cy="610" r="52" fill="#1A1E25"></circle>
+<rect x="330" y="400" width="420" height="400" rx="190" fill="url(#pc-shell)"></rect>
+<circle cx="362" cy="486" r="48" fill="url(#pc-curl)"></circle>
+<circle cx="410" cy="436" r="54" fill="url(#pc-curl)"></circle>
+<circle cx="474" cy="406" r="56" fill="url(#pc-curl)"></circle>
+<circle cx="540" cy="396" r="58" fill="url(#pc-curl)"></circle>
+<circle cx="606" cy="406" r="56" fill="url(#pc-curl)"></circle>
+<circle cx="670" cy="436" r="54" fill="url(#pc-curl)"></circle>
+<circle cx="718" cy="486" r="48" fill="url(#pc-curl)"></circle>
+<path d="M384 408 Q404 388 430 396 M450 376 Q472 360 498 368 M520 362 Q542 350 566 360 M586 368 Q608 358 630 370 M650 388 Q670 380 690 394" stroke="#6B7280" stroke-width="6" fill="none" stroke-linecap="round"></path>
+<rect x="378" y="506" width="324" height="214" rx="96" fill="url(#pc-visor)"></rect>
+<path d="M416 536 C 452 520, 500 516, 544 520" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.1"></path>
+<path d="M614 566 L614 676" stroke="#34D399" stroke-width="4" stroke-linecap="round" filter="url(#pc-glowf)"></path>
+<rect x="600" y="586" width="28" height="64" rx="4" fill="#34D399" filter="url(#pc-glowf)"></rect>
+<path d="M440 690 H520" stroke="#1E2A33" stroke-width="6" stroke-linecap="round"></path>
+</g>
+<text x="80" y="110" font-family="DejaVu Sans Mono" font-size="22" letter-spacing="2" fill="#10B981">XAUUSD · 03</text>
+<text x="1000" y="110" text-anchor="end" font-family="DejaVu Sans Mono" font-size="22" letter-spacing="2" fill="#64748B">2026</text>
+<text x="74" y="226" font-family="DejaVu Sans" font-weight="bold" font-size="118" letter-spacing="-4" fill="#F1F5F9">tedbot<tspan fill="#10B981">-v1</tspan></text>
+<text x="80" y="276" font-family="DejaVu Sans Mono" font-size="28" fill="#94A3B8">waiting for the setup.</text>
+</svg>

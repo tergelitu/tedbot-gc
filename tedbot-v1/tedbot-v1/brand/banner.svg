@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420">
+<rect width="1280" height="420" rx="28" fill="#070E18"/>
+<circle cx="1120" cy="60" r="220" fill="none" stroke="#132238" stroke-width="2"/>
+<circle cx="1120" cy="60" r="300" fill="none" stroke="#0F1C2E" stroke-width="2"/>
+<g transform="translate(70,50) scale(0.625)">
+<defs>
+<radialGradient id="tb-shell" cx="36%" cy="28%" r="80%"><stop offset="0%" stop-color="#FFFFFF"></stop><stop offset="55%" stop-color="#E7EAEF"></stop><stop offset="100%" stop-color="#B4BCC8"></stop></radialGradient>
+<radialGradient id="tb-curl" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#4A505A"></stop><stop offset="60%" stop-color="#22262D"></stop><stop offset="100%" stop-color="#121418"></stop></radialGradient>
+<filter id="tb-glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6" result="b"></feGaussianBlur><feMerge><feMergeNode in="b"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+<filter id="tb-soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"></feGaussianBlur></filter>
+<clipPath id="tb-clip"><circle cx="256" cy="256" r="256"></circle></clipPath>
+</defs>
+<g clip-path="url(#tb-clip)">
+<circle cx="256" cy="256" r="256" fill="#0F1B2D"></circle>
+<path d="M116 512 C 122 428, 180 390, 256 390 C 332 390, 390 428, 396 512 Z" fill="url(#tb-shell)"></path>
+<rect x="228" y="330" width="56" height="64" rx="14" fill="#1A1E25"></rect>
+<ellipse cx="256" cy="356" rx="112" ry="18" fill="#000000" opacity="0.35" filter="url(#tb-soft)"></ellipse>
+<circle cx="122" cy="242" r="28" fill="#1A1E25"></circle>
+<circle cx="390" cy="242" r="28" fill="#1A1E25"></circle>
+<rect x="128" y="118" width="256" height="232" rx="108" fill="url(#tb-shell)"></rect>
+<circle cx="156" cy="172" r="26" fill="url(#tb-curl)"></circle>
+<circle cx="182" cy="142" r="29" fill="url(#tb-curl)"></circle>
+<circle cx="216" cy="124" r="30" fill="url(#tb-curl)"></circle>
+<circle cx="256" cy="118" r="31" fill="url(#tb-curl)"></circle>
+<circle cx="296" cy="124" r="30" fill="url(#tb-curl)"></circle>
+<circle cx="330" cy="142" r="29" fill="url(#tb-curl)"></circle>
+<circle cx="356" cy="172" r="26" fill="url(#tb-curl)"></circle>
+<path d="M170 132 Q182 120 196 126 M206 112 Q218 102 232 108 M246 104 Q258 96 272 102 M286 110 Q298 104 310 112 M320 128 Q332 124 342 134" stroke="#6B7280" stroke-width="3.5" fill="none" stroke-linecap="round"></path>
+<rect x="158" y="184" width="196" height="132" rx="60" fill="#0B0E13"></rect>
+<path d="M186 204 C 206 194, 236 190, 262 192" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.12"></path>
+<rect x="202" y="224" width="28" height="40" rx="14" fill="#34D399" filter="url(#tb-glow)"></rect>
+<rect x="282" y="224" width="28" height="40" rx="14" fill="#34D399" filter="url(#tb-glow)"></rect>
+<path d="M230 284 Q256 302 282 284" stroke="#34D399" stroke-width="6" fill="none" stroke-linecap="round" filter="url(#tb-glow)"></path>
+</g>
+<g opacity="1">
+<circle cx="430" cy="430" r="36" fill="#0F1B2D"></circle>
+<circle cx="430" cy="430" r="26" fill="#10B981"></circle>
+</g>
+</g>
+<text x="440" y="190" font-family="DejaVu Sans, Arial, sans-serif" font-size="96" font-weight="700" fill="#F1F5F9" letter-spacing="-2">tedbot</text>
+<rect x="816" y="118" width="118" height="78" rx="16" fill="#10B981"/>
+<text x="875" y="174" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="46" font-weight="700" fill="#06281D">-v1</text>
+<text x="442" y="250" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" fill="#94A3B8">XAUUSD trading assistant · MT5 · Telegram</text>
+<circle cx="452" cy="306" r="8" fill="#10B981"/>
+<text x="472" y="315" font-family="DejaVu Sans Mono, monospace" font-size="24" fill="#CBD5E1">status: demo-first · one engine for backtest + live</text>
+</svg>

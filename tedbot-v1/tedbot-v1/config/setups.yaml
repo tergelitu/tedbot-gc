@@ -1,0 +1,93 @@
+# tedbot-v1 setups
+# mode: live | demo | alert | off
+#   live  = real account (only after it passes the demo gate)
+#   demo  = auto-trades the DEMO account
+#   alert = Telegram only, you decide
+#   off   = disabled
+# trigger:  the entry engine (engine/core.py)
+# require:  context that must be present at signal time
+#           liq_sweep, bos, choch, poc_shift, nwog, ndog, htf_fvg
+# concepts: how this setup maps to your journal tags (for the "You" column)
+# backtest: research note. The live verdict ([PASS] in reports) comes from data/backtest_stats.json -> gate.passed
+
+setups:
+  - id: liq_sweep_ob
+    name: Liq sweep + OB
+    trigger: OB
+    variants: [BOS]
+    require: [liq_sweep]
+    killzone: true
+    tp_r: 5
+    mode: demo
+    concepts: [Liq sweep, OB]
+    backtest: near-pass   # Setup A: +0.25R 2023-25, -0.03R in 2026 with live-exact rules
+
+  - id: ict2022_poc
+    name: ICT 2022 + POC
+    trigger: ICT 2022 model
+    variants: [no sweep]
+    require: [poc_shift]
+    killzone: true
+    tp_r: 4
+    mode: demo
+    concepts: [FVG, POC, Structure break]
+    backtest: passed      # Setup B
+
+  - id: poc_structure
+    name: POC + Structure
+    trigger: POC shift + structure
+    variants: [BOS]
+    killzone: true
+    daily_bias: true
+    tp_r: 5
+    mode: demo
+    concepts: [POC, Structure break]
+    backtest: passed
+
+  - id: fvg_structure
+    name: FVG + Structure
+    trigger: FVG 5m
+    require: [bos]
+    daily_bias: true
+    tp_r: 5
+    mode: demo
+    concepts: [FVG, Structure break]
+    backtest: thin        # +0.02R
+
+  - id: fvg_htf_poc
+    name: FVG + HTF zone + POC
+    trigger: FVG 1h
+    require: [poc_shift]
+    tp_r: 5
+    mode: demo
+    concepts: [FVG, HTF zone, POC]
+    backtest: thin        # +0.08R
+
+  - id: ob_structure
+    name: OB + Structure
+    trigger: OB
+    variants: [CHoCH]
+    require: [bos]
+    daily_bias: true
+    tp_r: 4
+    mode: demo
+    concepts: [OB, Structure break]
+    backtest: too-few     # 25 trades
+
+  # ---- discretion setups: your edge, coded versions lose in backtest -> demo only
+  - {id: poc, name: POC, trigger: POC retest, variants: [BOS], tp_r: 5, mode: demo, concepts: [POC], backtest: failed}
+  - {id: liq_sweep, name: Liq sweep, trigger: Liq sweep, daily_bias: true, tp_r: 3, mode: demo, concepts: [Liq sweep], backtest: failed}
+  - {id: breaker, name: Breaker, trigger: Breaker, daily_bias: true, tp_r: 4, mode: demo, concepts: [Breaker], backtest: failed}
+  - {id: fvg, name: FVG, trigger: FVG 5m, tp_r: 5, mode: demo, concepts: [FVG], backtest: failed}
+  - {id: ndog, name: NDOG, trigger: NDOG, tp_r: 4, mode: demo, concepts: [NDOG], backtest: failed}
+  - {id: ob, name: OB, trigger: OB, variants: [BOS], daily_bias: true, tp_r: 5, mode: demo, concepts: [OB], backtest: failed}
+  - {id: nwog, name: NWOG, trigger: NWOG, tp_r: 2, mode: demo, concepts: [NWOG], backtest: failed}
+  - {id: fvg_htf, name: FVG + HTF zone, trigger: FVG 1h, tp_r: 5, mode: demo, concepts: [FVG, HTF zone], backtest: failed}
+  - {id: liq_sweep_structure, name: Liq sweep + Structure, trigger: Liq sweep, require: [bos], tp_r: 5, mode: demo, concepts: [Liq sweep, Structure break], backtest: failed}
+  - {id: liq_sweep_poc, name: Liq sweep + POC, trigger: POC retest, variants: [BOS], require: [liq_sweep], daily_bias: true, tp_r: 2, mode: demo, concepts: [Liq sweep, POC], backtest: failed}
+  - {id: breaker_poc, name: Breaker + POC, trigger: Breaker, require: [poc_shift], tp_r: 4, mode: demo, concepts: [Breaker, POC], backtest: failed}
+  - {id: breaker_fvg_htf, name: Breaker + FVG + HTF, trigger: Breaker, require: [htf_fvg], daily_bias: true, tp_r: 4, mode: demo, concepts: [Breaker, FVG, HTF zone], backtest: failed}
+  - {id: fvg_poc, name: FVG + POC, trigger: FVG 5m, require: [poc_shift], daily_bias: true, tp_r: 4, mode: demo, concepts: [FVG, POC], backtest: failed}
+
+  # ---- disabled
+  - {id: structure, name: Structure break, trigger: Structure, variants: [BOS], tp_r: 5, mode: "off", concepts: [Structure break], backtest: failed}

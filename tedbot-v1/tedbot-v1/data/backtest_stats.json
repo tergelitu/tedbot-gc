@@ -1,0 +1,786 @@
+{
+  "generated": "2026-11-22T09:52:47.869532+00:00",
+  "data": "/home/claude/a/xau_m1.parquet",
+  "setups": {
+    "liq_sweep_ob": {
+      "all": {
+        "n": 151,
+        "win_rate": 19.2,
+        "be_rate": 13.2,
+        "avg_r": 0.167,
+        "total_r": 25.1,
+        "profit_factor": 1.22
+      },
+      "build_2023_2025": {
+        "n": 106,
+        "win_rate": 20.8,
+        "be_rate": 14.2,
+        "avg_r": 0.251,
+        "total_r": 26.6,
+        "profit_factor": 1.33
+      },
+      "validate_2026": {
+        "n": 45,
+        "win_rate": 15.6,
+        "be_rate": 11.1,
+        "avg_r": -0.033,
+        "total_r": -1.5,
+        "profit_factor": 0.96
+      },
+      "gate": {
+        "years": {
+          "2023": 0.005,
+          "2024": 0.334,
+          "2025": 0.321,
+          "2026": -0.033
+        },
+        "avg_r_cost6": 0.107,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": true,
+        "passed": false
+      }
+    },
+    "ict2022_poc": {
+      "all": {
+        "n": 154,
+        "win_rate": 24.7,
+        "be_rate": 13.0,
+        "avg_r": 0.287,
+        "total_r": 44.1,
+        "profit_factor": 1.42
+      },
+      "build_2023_2025": {
+        "n": 129,
+        "win_rate": 24.0,
+        "be_rate": 12.4,
+        "avg_r": 0.241,
+        "total_r": 31.0,
+        "profit_factor": 1.34
+      },
+      "validate_2026": {
+        "n": 25,
+        "win_rate": 28.0,
+        "be_rate": 16.0,
+        "avg_r": 0.524,
+        "total_r": 13.1,
+        "profit_factor": 1.89
+      },
+      "gate": {
+        "years": {
+          "2023": 0.342,
+          "2024": 0.296,
+          "2025": 0.077,
+          "2026": 0.524
+        },
+        "avg_r_cost6": 0.248,
+        "every_year_positive": true,
+        "n_100": true,
+        "positive_at_6pip_cost": true,
+        "passed": true
+      }
+    },
+    "poc_structure": {
+      "all": {
+        "n": 384,
+        "win_rate": 15.4,
+        "be_rate": 13.0,
+        "avg_r": 0.084,
+        "total_r": 32.3,
+        "profit_factor": 1.11
+      },
+      "build_2023_2025": {
+        "n": 327,
+        "win_rate": 15.3,
+        "be_rate": 12.8,
+        "avg_r": 0.09,
+        "total_r": 29.4,
+        "profit_factor": 1.12
+      },
+      "validate_2026": {
+        "n": 57,
+        "win_rate": 15.8,
+        "be_rate": 14.0,
+        "avg_r": 0.051,
+        "total_r": 2.9,
+        "profit_factor": 1.07
+      },
+      "gate": {
+        "years": {
+          "2023": 0.085,
+          "2024": 0.124,
+          "2025": 0.061,
+          "2026": 0.051
+        },
+        "avg_r_cost6": 0.049,
+        "every_year_positive": true,
+        "n_100": true,
+        "positive_at_6pip_cost": true,
+        "passed": true
+      }
+    },
+    "fvg_structure": {
+      "all": {
+        "n": 1408,
+        "win_rate": 16.0,
+        "be_rate": 14.4,
+        "avg_r": 0.021,
+        "total_r": 29.9,
+        "profit_factor": 1.03
+      },
+      "build_2023_2025": {
+        "n": 989,
+        "win_rate": 15.7,
+        "be_rate": 15.2,
+        "avg_r": 0.0,
+        "total_r": 0.0,
+        "profit_factor": 1.0
+      },
+      "validate_2026": {
+        "n": 419,
+        "win_rate": 16.7,
+        "be_rate": 12.6,
+        "avg_r": 0.071,
+        "total_r": 29.9,
+        "profit_factor": 1.09
+      },
+      "gate": {
+        "years": {
+          "2023": -0.171,
+          "2024": -0.023,
+          "2025": 0.093,
+          "2026": 0.071
+        },
+        "avg_r_cost6": -0.025,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": false,
+        "passed": false
+      }
+    },
+    "fvg_htf_poc": {
+      "all": {
+        "n": 260,
+        "win_rate": 14.2,
+        "be_rate": 10.4,
+        "avg_r": 0.077,
+        "total_r": 20.1,
+        "profit_factor": 1.1
+      },
+      "build_2023_2025": {
+        "n": 228,
+        "win_rate": 14.0,
+        "be_rate": 11.0,
+        "avg_r": 0.093,
+        "total_r": 21.2,
+        "profit_factor": 1.13
+      },
+      "validate_2026": {
+        "n": 32,
+        "win_rate": 15.6,
+        "be_rate": 6.2,
+        "avg_r": -0.033,
+        "total_r": -1.1,
+        "profit_factor": 0.96
+      },
+      "gate": {
+        "years": {
+          "2023": -0.341,
+          "2024": 0.376,
+          "2025": 0.149,
+          "2026": -0.033
+        },
+        "avg_r_cost6": 0.053,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": true,
+        "passed": false
+      }
+    },
+    "ob_structure": {
+      "all": {
+        "n": 25,
+        "win_rate": 20.0,
+        "be_rate": 16.0,
+        "avg_r": 0.05,
+        "total_r": 1.2,
+        "profit_factor": 1.07
+      },
+      "build_2023_2025": {
+        "n": 13,
+        "win_rate": 23.1,
+        "be_rate": 7.7,
+        "avg_r": 0.094,
+        "total_r": 1.2,
+        "profit_factor": 1.12
+      },
+      "validate_2026": {
+        "n": 12,
+        "win_rate": 16.7,
+        "be_rate": 25.0,
+        "avg_r": 0.001,
+        "total_r": 0.0,
+        "profit_factor": 1.0
+      },
+      "gate": {
+        "years": {
+          "2023": 0.096,
+          "2024": 0.1,
+          "2025": 0.089,
+          "2026": 0.001
+        },
+        "avg_r_cost6": -0.006,
+        "every_year_positive": true,
+        "n_100": false,
+        "positive_at_6pip_cost": false,
+        "passed": false
+      }
+    },
+    "poc": {
+      "all": {
+        "n": 1986,
+        "win_rate": 14.0,
+        "be_rate": 13.9,
+        "avg_r": -0.092,
+        "total_r": -183.3,
+        "profit_factor": 0.88
+      },
+      "build_2023_2025": {
+        "n": 1369,
+        "win_rate": 14.8,
+        "be_rate": 14.2,
+        "avg_r": -0.045,
+        "total_r": -61.3,
+        "profit_factor": 0.94
+      },
+      "validate_2026": {
+        "n": 617,
+        "win_rate": 12.3,
+        "be_rate": 13.1,
+        "avg_r": -0.198,
+        "total_r": -122.0,
+        "profit_factor": 0.75
+      },
+      "gate": {
+        "years": {
+          "2023": -0.244,
+          "2024": -0.063,
+          "2025": 0.075,
+          "2026": -0.198
+        },
+        "avg_r_cost6": -0.14,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": false,
+        "passed": false
+      }
+    },
+    "liq_sweep": {
+      "all": {
+        "n": 841,
+        "win_rate": 19.7,
+        "be_rate": 19.0,
+        "avg_r": -0.126,
+        "total_r": -105.8,
+        "profit_factor": 0.82
+      },
+      "build_2023_2025": {
+        "n": 583,
+        "win_rate": 18.9,
+        "be_rate": 19.0,
+        "avg_r": -0.172,
+        "total_r": -100.4,
+        "profit_factor": 0.76
+      },
+      "validate_2026": {
+        "n": 258,
+        "win_rate": 21.7,
+        "be_rate": 19.0,
+        "avg_r": -0.021,
+        "total_r": -5.4,
+        "profit_factor": 0.97
+      },
+      "gate": {
+        "years": {
+          "2023": -0.267,
+          "2024": -0.076,
+          "2025": -0.189,
+          "2026": -0.021
+        },
+        "avg_r_cost6": -0.179,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": false,
+        "passed": false
+      }
+    },
+    "breaker": {
+      "all": {
+        "n": 1056,
+        "win_rate": 13.0,
+        "be_rate": 16.9,
+        "avg_r": -0.298,
+        "total_r": -315.1,
+        "profit_factor": 0.63
+      },
+      "build_2023_2025": {
+        "n": 586,
+        "win_rate": 13.5,
+        "be_rate": 16.4,
+        "avg_r": -0.294,
+        "total_r": -172.3,
+        "profit_factor": 0.64
+      },
+      "validate_2026": {
+        "n": 470,
+        "win_rate": 12.3,
+        "be_rate": 17.4,
+        "avg_r": -0.304,
+        "total_r": -142.8,
+        "profit_factor": 0.61
+      },
+      "gate": {
+        "years": {
+          "2023": -0.04,
+          "2024": -0.555,
+          "2025": -0.233,
+          "2026": -0.304
+        },
+        "avg_r_cost6": -0.356,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": false,
+        "passed": false
+      }
+    },
+    "fvg": {
+      "all": {
+        "n": 3523,
+        "win_rate": 15.2,
+        "be_rate": 13.7,
+        "avg_r": -0.034,
+        "total_r": -121.2,
+        "profit_factor": 0.96
+      },
+      "build_2023_2025": {
+        "n": 2456,
+        "win_rate": 15.5,
+        "be_rate": 13.7,
+        "avg_r": -0.025,
+        "total_r": -60.5,
+        "profit_factor": 0.97
+      },
+      "validate_2026": {
+        "n": 1067,
+        "win_rate": 14.4,
+        "be_rate": 13.7,
+        "avg_r": -0.057,
+        "total_r": -60.7,
+        "profit_factor": 0.93
+      },
+      "gate": {
+        "years": {
+          "2023": -0.124,
+          "2024": -0.016,
+          "2025": 0.025,
+          "2026": -0.057
+        },
+        "avg_r_cost6": -0.082,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": false,
+        "passed": false
+      }
+    },
+    "ndog": {
+      "all": {
+        "n": 105,
+        "win_rate": 23.8,
+        "be_rate": 9.5,
+        "avg_r": 0.176,
+        "total_r": 18.5,
+        "profit_factor": 1.24
+      },
+      "build_2023_2025": {
+        "n": 60,
+        "win_rate": 33.3,
+        "be_rate": 11.7,
+        "avg_r": 0.659,
+        "total_r": 39.5,
+        "profit_factor": 2.04
+      },
+      "validate_2026": {
+        "n": 45,
+        "win_rate": 11.1,
+        "be_rate": 6.7,
+        "avg_r": -0.467,
+        "total_r": -21.0,
+        "profit_factor": 0.48
+      },
+      "gate": {
+        "years": {
+          "2023": 0.61,
+          "2024": 0.516,
+          "2025": 0.737,
+          "2026": -0.467
+        },
+        "avg_r_cost6": 0.122,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": true,
+        "passed": false
+      }
+    },
+    "ob": {
+      "all": {
+        "n": 1142,
+        "win_rate": 13.8,
+        "be_rate": 13.6,
+        "avg_r": -0.151,
+        "total_r": -172.0,
+        "profit_factor": 0.82
+      },
+      "build_2023_2025": {
+        "n": 675,
+        "win_rate": 14.5,
+        "be_rate": 14.8,
+        "avg_r": -0.114,
+        "total_r": -77.0,
+        "profit_factor": 0.86
+      },
+      "validate_2026": {
+        "n": 467,
+        "win_rate": 12.8,
+        "be_rate": 11.8,
+        "avg_r": -0.203,
+        "total_r": -95.0,
+        "profit_factor": 0.76
+      },
+      "gate": {
+        "years": {
+          "2023": -0.304,
+          "2024": -0.148,
+          "2025": -0.063,
+          "2026": -0.203
+        },
+        "avg_r_cost6": -0.209,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": false,
+        "passed": false
+      }
+    },
+    "nwog": {
+      "all": {
+        "n": 132,
+        "win_rate": 26.5,
+        "be_rate": 18.9,
+        "avg_r": -0.103,
+        "total_r": -13.6,
+        "profit_factor": 0.83
+      },
+      "build_2023_2025": {
+        "n": 116,
+        "win_rate": 27.6,
+        "be_rate": 19.8,
+        "avg_r": -0.067,
+        "total_r": -7.8,
+        "profit_factor": 0.89
+      },
+      "validate_2026": {
+        "n": 16,
+        "win_rate": 18.8,
+        "be_rate": 12.5,
+        "avg_r": -0.368,
+        "total_r": -5.9,
+        "profit_factor": 0.49
+      },
+      "gate": {
+        "years": {
+          "2023": -0.262,
+          "2024": 0.099,
+          "2025": 0.009,
+          "2026": -0.368
+        },
+        "avg_r_cost6": -0.147,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": false,
+        "passed": false
+      }
+    },
+    "fvg_htf": {
+      "all": {
+        "n": 558,
+        "win_rate": 14.5,
+        "be_rate": 9.9,
+        "avg_r": 0.048,
+        "total_r": 26.8,
+        "profit_factor": 1.06
+      },
+      "build_2023_2025": {
+        "n": 490,
+        "win_rate": 14.5,
+        "be_rate": 9.8,
+        "avg_r": 0.061,
+        "total_r": 30.0,
+        "profit_factor": 1.08
+      },
+      "validate_2026": {
+        "n": 68,
+        "win_rate": 14.7,
+        "be_rate": 10.3,
+        "avg_r": -0.047,
+        "total_r": -3.2,
+        "profit_factor": 0.94
+      },
+      "gate": {
+        "years": {
+          "2023": -0.211,
+          "2024": 0.183,
+          "2025": 0.13,
+          "2026": -0.047
+        },
+        "avg_r_cost6": 0.024,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": true,
+        "passed": false
+      }
+    },
+    "liq_sweep_structure": {
+      "all": {
+        "n": 209,
+        "win_rate": 16.3,
+        "be_rate": 9.6,
+        "avg_r": 0.017,
+        "total_r": 3.6,
+        "profit_factor": 1.02
+      },
+      "build_2023_2025": {
+        "n": 149,
+        "win_rate": 17.4,
+        "be_rate": 8.7,
+        "avg_r": 0.084,
+        "total_r": 12.6,
+        "profit_factor": 1.1
+      },
+      "validate_2026": {
+        "n": 60,
+        "win_rate": 13.3,
+        "be_rate": 11.7,
+        "avg_r": -0.15,
+        "total_r": -9.0,
+        "profit_factor": 0.81
+      },
+      "gate": {
+        "years": {
+          "2023": 0.516,
+          "2024": -0.059,
+          "2025": -0.076,
+          "2026": -0.15
+        },
+        "avg_r_cost6": -0.033,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": false,
+        "passed": false
+      }
+    },
+    "liq_sweep_poc": {
+      "all": {
+        "n": 123,
+        "win_rate": 30.1,
+        "be_rate": 14.6,
+        "avg_r": -0.046,
+        "total_r": -5.7,
+        "profit_factor": 0.93
+      },
+      "build_2023_2025": {
+        "n": 100,
+        "win_rate": 31.0,
+        "be_rate": 13.0,
+        "avg_r": -0.043,
+        "total_r": -4.3,
+        "profit_factor": 0.93
+      },
+      "validate_2026": {
+        "n": 23,
+        "win_rate": 26.1,
+        "be_rate": 21.7,
+        "avg_r": -0.06,
+        "total_r": -1.4,
+        "profit_factor": 0.89
+      },
+      "gate": {
+        "years": {
+          "2023": -0.187,
+          "2024": -0.148,
+          "2025": 0.173,
+          "2026": -0.06
+        },
+        "avg_r_cost6": -0.094,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": false,
+        "passed": false
+      }
+    },
+    "breaker_poc": {
+      "all": {
+        "n": 858,
+        "win_rate": 15.5,
+        "be_rate": 16.0,
+        "avg_r": -0.182,
+        "total_r": -155.8,
+        "profit_factor": 0.77
+      },
+      "build_2023_2025": {
+        "n": 477,
+        "win_rate": 15.5,
+        "be_rate": 15.9,
+        "avg_r": -0.201,
+        "total_r": -95.9,
+        "profit_factor": 0.75
+      },
+      "validate_2026": {
+        "n": 381,
+        "win_rate": 15.5,
+        "be_rate": 16.0,
+        "avg_r": -0.157,
+        "total_r": -59.9,
+        "profit_factor": 0.79
+      },
+      "gate": {
+        "years": {
+          "2023": 0.378,
+          "2024": -0.257,
+          "2025": -0.263,
+          "2026": -0.157
+        },
+        "avg_r_cost6": -0.24,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": false,
+        "passed": false
+      }
+    },
+    "breaker_fvg_htf": {
+      "all": {
+        "n": 89,
+        "win_rate": 15.7,
+        "be_rate": 14.6,
+        "avg_r": -0.19,
+        "total_r": -16.9,
+        "profit_factor": 0.76
+      },
+      "build_2023_2025": {
+        "n": 40,
+        "win_rate": 25.0,
+        "be_rate": 10.0,
+        "avg_r": 0.206,
+        "total_r": 8.2,
+        "profit_factor": 1.27
+      },
+      "validate_2026": {
+        "n": 49,
+        "win_rate": 8.2,
+        "be_rate": 18.4,
+        "avg_r": -0.513,
+        "total_r": -25.2,
+        "profit_factor": 0.38
+      },
+      "gate": {
+        "years": {
+          "2023": -0.802,
+          "2024": 0.3,
+          "2025": 0.282,
+          "2026": -0.513
+        },
+        "avg_r_cost6": -0.252,
+        "every_year_positive": false,
+        "n_100": false,
+        "positive_at_6pip_cost": false,
+        "passed": false
+      }
+    },
+    "fvg_poc": {
+      "all": {
+        "n": 1635,
+        "win_rate": 18.2,
+        "be_rate": 15.6,
+        "avg_r": -0.021,
+        "total_r": -34.1,
+        "profit_factor": 0.97
+      },
+      "build_2023_2025": {
+        "n": 1115,
+        "win_rate": 18.0,
+        "be_rate": 15.9,
+        "avg_r": -0.037,
+        "total_r": -41.3,
+        "profit_factor": 0.95
+      },
+      "validate_2026": {
+        "n": 520,
+        "win_rate": 18.5,
+        "be_rate": 15.0,
+        "avg_r": 0.014,
+        "total_r": 7.2,
+        "profit_factor": 1.02
+      },
+      "gate": {
+        "years": {
+          "2023": -0.071,
+          "2024": 0.017,
+          "2025": -0.058,
+          "2026": 0.014
+        },
+        "avg_r_cost6": -0.067,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": false,
+        "passed": false
+      }
+    },
+    "structure": {
+      "all": {
+        "n": 1843,
+        "win_rate": 15.0,
+        "be_rate": 13.8,
+        "avg_r": 0.019,
+        "total_r": 35.2,
+        "profit_factor": 1.03
+      },
+      "build_2023_2025": {
+        "n": 1322,
+        "win_rate": 15.5,
+        "be_rate": 14.4,
+        "avg_r": 0.063,
+        "total_r": 83.0,
+        "profit_factor": 1.08
+      },
+      "validate_2026": {
+        "n": 521,
+        "win_rate": 13.8,
+        "be_rate": 12.3,
+        "avg_r": -0.092,
+        "total_r": -47.8,
+        "profit_factor": 0.88
+      },
+      "gate": {
+        "years": {
+          "2023": 0.012,
+          "2024": 0.08,
+          "2025": 0.081,
+          "2026": -0.092
+        },
+        "avg_r_cost6": -0.017,
+        "every_year_positive": false,
+        "n_100": true,
+        "positive_at_6pip_cost": false,
+        "passed": false
+      }
+    }
+  }
+}

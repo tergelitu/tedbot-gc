@@ -1,0 +1,82 @@
+<b>tedbot-v1</b> · Daily Report
+Fri 20 Nov 2026 · XAUUSD
+--------------------
+<b>TODAY  +5.6R</b>   2W · 1L · 1BE
+Demo   +284.00 · +5.6R
+Live   no trades
+
+<b>TRADES TODAY</b>
+1 · 03:15 London · BUY
+   Liq sweep + OB  (demo)
+   TP  +4.9R
+2 · 08:40 New-York · BUY
+   ICT 2022 + POC  (demo)
+   BE  -0.1R
+3 · 09:25 New-York · SELL
+   POC + Structure  (demo)
+   SL  -1.1R
+4 · 19:10 Asia · BUY
+   NWOG  (demo)
+   TP  +1.9R
+
+<b>SETUP SCORECARD</b>
+<i>win% · avg R · (trades)</i>
+
+<b>ICT 2022 + POC</b>  DEMO · backtest pass
+<code>   You      50% · +1.64 (2)
+   Backtest 25% · +0.29 (154)
+   Demo     0% · -0.10 (1)
+   Live     —</code>
+
+<b>POC + Structure</b>  DEMO · backtest pass
+<code>   You      42% · +0.79 (12)
+   Backtest 15% · +0.08 (384)
+   Demo     0% · -1.10 (1)
+   Live     —</code>
+
+<b>Liq sweep + OB</b>  DEMO · backtest fail
+<code>   You      75% · +1.41 (4)
+   Backtest 19% · +0.17 (151)
+   Demo     100% · +4.90 (1)
+   Live     —</code>
+
+<b>NWOG</b>  DEMO · backtest fail
+<code>   You      67% · +1.60 (9)
+   Backtest 26% · -0.10 (132)
+   Demo     100% · +1.90 (1)
+   Live     —</code>
+
+<b>FVG + Structure</b>  DEMO · backtest fail
+<code>   You      30% · +0.76 (10)
+   Backtest 16% · +0.02 (1408)
+   Demo     —
+   Live     —</code>
+
+<b>FVG + HTF zone + POC</b>  DEMO · backtest fail
+<code>   You      67% · +2.43 (3)
+   Backtest 14% · +0.08 (260)
+   Demo     —
+   Live     —</code>
+… 13 more · /setups for all
+
+<b>WATCH</b>
+• skipped 1× – spread 5.2 pips
+
+Week: +5.6R · Month: +5.6R
+--------------------
+/status  /setups  /stop  /start  /mode
+
+========================================
+
+<b>tedbot-v1</b> · NEW TRADE (demo)
+<b>SELL XAUUSD</b> · Liq sweep + OB
+London · 05:15 UTC-5
+
+<code>Entry  3712.40  (limit)
+SL     3718.10  (57 pips · 1R)
+TP     3683.90  (5R)
+BE at  3698.15
+Lot    0.17  (1.0% risk)</code>
+
+Why: liquidity swept, 5m close back inside
+Odds: You 75% (4) · Backtest 19.2% · +0.17R

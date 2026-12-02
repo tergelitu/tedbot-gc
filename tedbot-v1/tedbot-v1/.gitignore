@@ -1,0 +1,8 @@
+config/.env
+data/*.csv
+data/*.parquet
+data/*.sqlite
+logs/
+.venv/
+__pycache__/
+*.pyc

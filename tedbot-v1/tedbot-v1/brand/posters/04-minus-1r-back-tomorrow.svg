@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="tedbot-v1 slumped on a desk with its head on folded arms, eyes dimmed, next to a tablet showing a red losing trade">
+<defs>
+<radialGradient id="pd-glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#1A2436"></stop><stop offset="100%" stop-color="#0A1220" stop-opacity="0"></stop></radialGradient>
+<radialGradient id="pd-shell" cx="36%" cy="26%" r="80%"><stop offset="0%" stop-color="#FFFFFF"></stop><stop offset="55%" stop-color="#E6E9EE"></stop><stop offset="100%" stop-color="#AEB7C3"></stop></radialGradient>
+<radialGradient id="pd-curl" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#4A505A"></stop><stop offset="60%" stop-color="#22262D"></stop><stop offset="100%" stop-color="#121418"></stop></radialGradient>
+<radialGradient id="pd-redlight" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#EF4444" stop-opacity="0.35"></stop><stop offset="100%" stop-color="#EF4444" stop-opacity="0"></stop></radialGradient>
+<filter id="pd-glowf" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="8" result="b"></feGaussianBlur><feMerge><feMergeNode in="b"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+<filter id="pd-soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="22"></feGaussianBlur></filter>
+</defs>
+<rect width="1080" height="1350" fill="#0A1220"></rect>
+<circle cx="540" cy="760" r="480" fill="url(#pd-glow)"></circle>
+<rect x="40" y="40" width="1000" height="1270" rx="8" fill="none" stroke="#1B2B42" stroke-width="2"></rect>
+<path d="M240 1350 C 250 1150, 360 1060, 520 1050 C 680 1060, 790 1150, 800 1350 Z" fill="url(#pd-shell)"></path>
+<rect x="60" y="1010" width="960" height="34" rx="6" fill="#18212F"></rect>
+<rect x="60" y="1044" width="960" height="306" fill="#111823"></rect>
+<ellipse cx="520" cy="1012" rx="330" ry="22" fill="#000000" opacity="0.45" filter="url(#pd-soft)"></ellipse>
+<rect x="220" y="912" width="620" height="104" rx="52" fill="url(#pd-shell)"></rect>
+<ellipse cx="236" cy="964" rx="58" ry="50" fill="url(#pd-shell)"></ellipse>
+<ellipse cx="824" cy="964" rx="58" ry="50" fill="url(#pd-shell)"></ellipse>
+<path d="M300 930 H760" stroke="#B9C1CC" stroke-width="4" stroke-linecap="round" opacity="0.6"></path>
+<g transform="rotate(14 520 760)">
+<circle cx="306" cy="740" r="50" fill="#1A1E25"></circle>
+<circle cx="734" cy="740" r="50" fill="#1A1E25"></circle>
+<rect x="315" y="540" width="410" height="380" rx="185" fill="url(#pd-shell)"></rect>
+<circle cx="346" cy="622" r="46" fill="url(#pd-curl)"></circle>
+<circle cx="392" cy="574" r="52" fill="url(#pd-curl)"></circle>
+<circle cx="454" cy="545" r="54" fill="url(#pd-curl)"></circle>
+<circle cx="520" cy="536" r="56" fill="url(#pd-curl)"></circle>
+<circle cx="586" cy="545" r="54" fill="url(#pd-curl)"></circle>
+<circle cx="648" cy="574" r="52" fill="url(#pd-curl)"></circle>
+<circle cx="694" cy="622" r="46" fill="url(#pd-curl)"></circle>
+<path d="M366 548 Q386 528 412 536 M432 516 Q454 500 480 508 M502 502 Q524 490 548 500 M568 508 Q590 498 612 510 M632 528 Q652 520 672 534" stroke="#6B7280" stroke-width="6" fill="none" stroke-linecap="round"></path>
+<rect x="362" y="652" width="316" height="206" rx="94" fill="#0B0E13"></rect>
+<path d="M400 682 C 436 666, 484 662, 528 666" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.1"></path>
+<path d="M430 760 Q452 772 474 760" stroke="#1F7A5C" stroke-width="7" fill="none" stroke-linecap="round"></path>
+<path d="M566 760 Q588 772 610 760" stroke="#1F7A5C" stroke-width="7" fill="none" stroke-linecap="round"></path>
+<path d="M494 812 Q520 802 546 812" stroke="#1F7A5C" stroke-width="6" fill="none" stroke-linecap="round"></path>
+</g>
+<ellipse cx="880" cy="930" rx="150" ry="90" fill="url(#pd-redlight)"></ellipse>
+<g transform="rotate(-8 880 950)">
+<rect x="790" y="890" width="190" height="118" rx="16" fill="#0B0E13" stroke="#23303F" stroke-width="4"></rect>
+<path d="M808 914 L840 930 L862 922 L896 958 L920 950 L954 984" stroke="#EF4444" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#pd-glowf)"></path>
+<circle cx="954" cy="984" r="8" fill="#EF4444" filter="url(#pd-glowf)"></circle>
+</g>
+<text x="80" y="110" font-family="DejaVu Sans Mono" font-size="22" letter-spacing="2" fill="#10B981">XAUUSD · 04</text>
+<text x="1000" y="110" text-anchor="end" font-family="DejaVu Sans Mono" font-size="22" letter-spacing="2" fill="#64748B">2026</text>
+<text x="74" y="226" font-family="DejaVu Sans" font-weight="bold" font-size="118" letter-spacing="-4" fill="#F1F5F9">tedbot<tspan fill="#10B981">-v1</tspan></text>
+<text x="80" y="276" font-family="DejaVu Sans Mono" font-size="28" fill="#94A3B8"><tspan fill="#EF4444">-1R.</tspan> back tomorrow.</text>
+</svg>
